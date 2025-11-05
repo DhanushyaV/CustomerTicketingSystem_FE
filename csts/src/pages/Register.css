@@ -1,0 +1,92 @@
+.register-container {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+  color: white;
+}
+
+/* Left: Registration Form */
+.register-form {
+  flex: 1;
+  background: white;
+  color: #333;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-top-right-radius: 40px;
+  border-bottom-right-radius: 40px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.register-form h2 {
+  font-weight: 700;
+  color: #0077b6;
+}
+
+.register-form .form-control,
+.register-form .form-select {
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid #ccc;
+}
+
+.register-form .btn {
+  background-color: #0077b6;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.register-form .btn:hover {
+  background-color: #005f8a;
+}
+
+/* Right: Banner Section */
+.register-banner {
+  flex: 1;
+  background: url("/support-bg.svg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 50px;
+  color: white;
+}
+
+.banner-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.banner-content p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color: #f0f0f0;
+}
+
+.link-text {
+  color: #0077b6;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.link-text:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Fix */
+@media (max-width: 768px) {
+  .register-container {
+    flex-direction: column-reverse;
+  }
+  .register-form {
+    border-radius: 0;
+    padding: 30px;
+  }
+  .register-banner {
+    padding: 40px;
+  }
+}

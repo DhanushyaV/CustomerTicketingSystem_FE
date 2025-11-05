@@ -1,0 +1,175 @@
+.admin-dashboard {
+  padding: 25px;
+  background: #f9fbfd;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* Header */
+.dashboard-header {
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+  color: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Tabs */
+.dashboard-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.tab {
+  padding: 10px 25px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background: #e4e7ec;
+  color: #333;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.tab.active {
+  background: #0072ff;
+  color: white;
+  box-shadow: 0 0 10px rgba(0, 114, 255, 0.5);
+}
+
+.tab:hover {
+  transform: scale(1.05);
+}
+
+/* Cards */
+.summary-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 25px 0;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  width: 160px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 114, 255, 0.2);
+}
+
+.card h2 {
+  color: #0072ff;
+  margin: 0;
+}
+
+/* Charts */
+.charts-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.chart-box {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  width: 45%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  min-width: 300px;
+}
+
+/* Table */
+.table-container {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.styled-table th,
+.styled-table td {
+  border: 1px solid #eee;
+  padding: 12px;
+  text-align: center;
+}
+
+.styled-table th {
+  background: #0072ff;
+  color: white;
+  font-weight: 600;
+}
+
+.styled-table tr:nth-child(even) {
+  background: #f3f6fa;
+}
+.btn-view, .btn-pagination {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 6px 12px;
+  margin: 3px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-view:hover, .btn-pagination:hover {
+  background-color: #2980b9;
+}
+.btn-assign {
+  background-color: #2ecc71;
+}
+.btn-update {
+  background-color: #f39c12;
+}
+.btn-delete {
+  background-color: #e74c3c;
+}
+.btn-assign:hover {
+  background-color: #27ae60;
+}
+.btn-update:hover {
+  background-color: #d68910;
+}
+.btn-delete:hover {
+  background-color: #c0392b;
+}
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logout-btn {
+  background-color: #ff4d4f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.logout-btn:hover {
+  background-color: #d9363e;
+  transform: scale(1.05);
+}
